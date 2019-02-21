@@ -37,6 +37,8 @@ Install Git and get repository :
 
 `cd dashboard #from git root directory i.e game-zone`
 
+`npm install -g @angular/cli`
+
 `npm install`
 
 Edit src/environment/environment.js update API_URL (Eg. if your public IP is  3.8.15.23 then you can use http://3.8.15.23:4201)
