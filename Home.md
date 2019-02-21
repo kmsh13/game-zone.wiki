@@ -43,10 +43,10 @@ Install Git and get repository :
 
 `npm install`
 
-Edit src/environment/environment.js update API_URL (Eg. if your public IP is  3.8.15.23 then you can use http://3.8.15.23:4201)
+Edit src/environment/environment.js update API_URL (Eg. if your public IP is  3.8.15.23 then you can use http://3.8.15.23:4201 or in local you can use http://localhost:4201 )
 
 ` ng serve --host 0.0.0.0  --port 4200`
 
 **Access website from : **
 
-Access website from your public ip:4200 (Eg. if your public IP is  3.8.15.23 then you can access from  http://3.8.15.23:4200)
+Access website from your public ip:4200 (Eg. if your public IP is  3.8.15.23 then you can access from  http://3.8.15.23:4200 or in local you can use http://localhost:4200 )
