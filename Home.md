@@ -50,3 +50,13 @@ Edit src/environment/environment.js update API_URL (Eg. if your public IP is  3.
 **Access website from : **
 
 Access website from your public ip:4200 (Eg. if your public IP is  3.8.15.23 then you can access from  http://3.8.15.23:4200 or in local you can use http://localhost:4200 )
+
+# Running test
+
+Run test using following command : 
+
+`$ ng test`
+
+You will find output as follows : 
+
+
