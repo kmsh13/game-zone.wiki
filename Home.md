@@ -62,3 +62,11 @@ You will find output as follows :
 ![Test command](https://raw.githubusercontent.com/kmsh13/game-zone/master/wikiimage/test_command.jpg)
 
 ![Test browser](https://raw.githubusercontent.com/kmsh13/game-zone/master/wikiimage/test_browser.jpg)
+
+# Running Application
+
+![Running app](https://raw.githubusercontent.com/kmsh13/game-zone/master/wikiimage/run_application%20(1).jpg)
+
+![](https://github.com/kmsh13/game-zone/blob/master/wikiimage/app_home.png?raw=true)
+
+![](https://github.com/kmsh13/game-zone/blob/master/wikiimage/app_report.png?raw=true)
