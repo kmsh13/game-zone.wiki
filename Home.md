@@ -13,7 +13,7 @@ Please follow below deployment step to setup this application :
 
 `yum install -y nodejs`
 
-
+`#use master branch (Verify with : git branch and check active branch should be master)`
 
 Install Git and get repository : 
 
@@ -22,6 +22,8 @@ Install Git and get repository :
 `npm install git`
 
 `git clone https://github.com/kmsh13/game-zone.git `
+
+``
 
 `cd game-zone`
 
