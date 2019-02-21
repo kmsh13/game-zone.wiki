@@ -61,4 +61,4 @@ You will find output as follows :
 
 ![Test command](https://raw.githubusercontent.com/kmsh13/game-zone/master/wikiimage/test_command.jpg)
 
-![Test browser](https://raw.githubusercontent.com/kmsh13/game-zone/master/wikiimage/test_command.jpg)
+![Test browser](https://raw.githubusercontent.com/kmsh13/game-zone/master/wikiimage/test_browser.jpg)
